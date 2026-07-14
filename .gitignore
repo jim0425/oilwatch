@@ -1,0 +1,13 @@
+# Build outputs (the installer/zip ship via GitHub Releases, not in git)
+dist/
+build/
+*.spec.bak
+
+# Python
+__pycache__/
+*.pyc
+
+# Local secrets / runtime
+.env
+logs/
+last_result.json

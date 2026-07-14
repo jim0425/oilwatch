@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OilWatch — free 50-hour oil-change tracker for pilots</title>
+<style>
+  :root { --bg:#0e1726; --card:#152238; --ink:#eaf0fa; --muted:#9fb0c8; --accent:#2f81f7; --edge:#243352; }
+  @media (prefers-color-scheme: light) {
+    :root { --bg:#f4f7fc; --card:#ffffff; --ink:#0e1726; --muted:#55688a; --accent:#1a63d8; --edge:#dbe4f0; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family:"Segoe UI",system-ui,Arial,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+  .wrap { max-width:820px; margin:0 auto; padding:48px 22px 72px; }
+  .badge { color:var(--accent); font-weight:700; letter-spacing:.06em; text-transform:uppercase; font-size:.8rem; }
+  h1 { font-size:2.3rem; margin:.2em 0 .1em; }
+  .tag { color:var(--muted); font-size:1.15rem; margin-bottom:28px; }
+  .cta { display:inline-flex; align-items:center; gap:10px; background:var(--accent); color:#fff; text-decoration:none;
+         font-weight:600; font-size:1.1rem; padding:15px 26px; border-radius:12px; box-shadow:0 6px 20px rgba(47,129,247,.35); }
+  .cta:hover { filter:brightness(1.07); }
+  .sub { color:var(--muted); font-size:.9rem; margin-top:10px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:16px; margin:38px 0; }
+  .card { background:var(--card); border:1px solid var(--edge); border-radius:14px; padding:18px 20px; }
+  .card h3 { margin:.1em 0 .4em; font-size:1.05rem; }
+  .card p { margin:0; color:var(--muted); font-size:.95rem; }
+  ol { padding-left:1.2em; } ol li { margin:.35em 0; }
+  .note { background:var(--card); border:1px solid var(--edge); border-left:3px solid var(--accent);
+          border-radius:10px; padding:14px 18px; color:var(--muted); font-size:.92rem; margin-top:26px; }
+  footer { color:var(--muted); font-size:.82rem; margin-top:44px; border-top:1px solid var(--edge); padding-top:18px; }
+  code { background:rgba(127,127,127,.16); padding:.1em .4em; border-radius:5px; font-size:.9em; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="badge">Boulder Aviation · Free pilot tool</div>
+  <h1>OilWatch</h1>
+  <p class="tag">Never miss your 50-hour oil change. OilWatch reads your ForeFlight logbook,
+     adds up the hours flown since your last oil change, and tells you when you're getting close.</p>
+
+  <a class="cta" href="https://github.com/jim0425/oilwatch/releases/latest/download/OilWatch-Windows.zip">
+    ⬇ Download for Windows
+  </a>
+  <div class="sub">Free · Windows 10/11 · ~77 MB. Unzip and run <code>OilWatch.exe</code>.</div>
+
+  <div class="grid">
+    <div class="card"><h3>Reads your logbook</h3><p>Logs into ForeFlight for you (read-only) or reads a logbook CSV you export — your choice.</p></div>
+    <div class="card"><h3>Tells you in time</h3><p>Windows pop-up and/or email on the schedule you pick, with tiers as you near the interval.</p></div>
+    <div class="card"><h3>Private by design</h3><p>Your ForeFlight and email passwords stay on your PC (Windows Credential Manager). Nothing is uploaded.</p></div>
+  </div>
+
+  <h2>Set up in about 2 minutes</h2>
+  <ol>
+    <li>Download and unzip, then run <code>OilWatch.exe</code>.</li>
+    <li>Choose how to read your logbook — log into ForeFlight, or point it at a ForeFlight CSV export.</li>
+    <li>Set your tail, last oil-change date, and interval (default 50 hours).</li>
+    <li>Pick notifications (desktop pop-up and/or email) and a weekly schedule. Done.</li>
+  </ol>
+
+  <div class="note">
+    First launch downloads a small private browser engine (one-time, ~1–2 min). If Windows shows
+    "Windows protected your PC," click <b>More info → Run anyway</b> (the app isn't code-signed yet).
+    OilWatch's ForeFlight access is read-only — it never files, pays, or changes anything.
+  </div>
+
+  <footer>
+    OilWatch is a free tool from Boulder Aviation. Not affiliated with or endorsed by ForeFlight.
+    Uses your own ForeFlight credentials, on your own machine.
+  </footer>
+</div>
+</body>
+</html>

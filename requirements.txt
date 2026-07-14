@@ -1,0 +1,12 @@
+# Runtime deps
+playwright>=1.40        # headless ForeFlight Web login (run: python -m playwright install chromium)
+requests>=2.31
+python-dotenv>=1.0
+certifi>=2024.0
+keyring>=24.0           # store secrets in Windows Credential Manager
+pystray>=0.19           # system-tray icon
+pillow>=10.0            # tray icon image
+plyer>=2.1              # Windows desktop notifications
+
+# Build-time only (packaging)
+pyinstaller>=6.0

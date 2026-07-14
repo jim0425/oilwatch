@@ -1,0 +1,20 @@
+ForeFlight Logbook Import,This row is required for importing into ForeFlight. Do not delete or modify.,,,,,,,,,,,,
+,,,,,,,,,,,,,
+Aircraft Table,,,,,,,,,,,,,
+AircraftID,EquipmentType,TypeCode,Year,Make,Model,Category,Class,GearType,EngineType,Complex,HighPerformance,Pressurized,TAA
+N2552X,aircraft,C182,1976,Cessna,182P,airplane,airplane_single_engine_land,fixed_tricycle,Piston,false,true,false,false
+N12345,aircraft,C172,2001,Cessna,172S,airplane,airplane_single_engine_land,fixed_tricycle,Piston,false,false,false,false
+,,,,,,,,,,,,,
+Flights Table,,,,,,,,,,,,,
+Date,AircraftID,From,To,Route,TimeOut,TimeOff,TimeOn,TimeIn,OnDuty,OffDuty,TotalTime,PIC,Night
+2026-04-22,N2552X,KBJC,KAPA,,,,,,,,1.5,1.5,
+2026-05-10,N2552X,KBJC,KEIK,,,,,,,,2.0,2.0,
+2026-05-18,N2552X,KBDU,KBJC,,,,,,,,7.5,7.5,
+2026-05-25,N2552X,KBJC,KGXY,,,,,,,,5.0,5.0,
+2026-06-01,N2552X,KGXY,KBJC,,,,,,,,2.0,2.0,
+2026-06-07,N2552X,KBJC,KCYS,,,,,,,,6.0,6.0,1.0
+2026-06-12,N2552X,KCYS,KBJC,,,,,,,,4.0,4.0,
+2026-06-15,N12345,KBJC,KFNL,,,,,,,,3.0,3.0,
+2026-06-18,N2552X,KBJC,KSAF,,,,,,,,8.0,8.0,2.0
+2026-06-22,N2552X,KSAF,KBJC,,,,,,,,5.5,5.5,
+2026-06-27,N2552X,KBJC,KBDU,,,,,,,,4.0,4.0,
